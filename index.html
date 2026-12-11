@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FFF6E9">
+    <meta
+      name="description"
+      content="Meet Marlow, a tiny Persian with a royal appetite."
+    >
+    <title>Marlow — small princess, big opinions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@1&family=Sora:wght@800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Marlow home">
+        <span class="wordmark-paw" aria-hidden="true">✿</span>
+        <span>marlow</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="page">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#play">Play</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-label">PERSIAN / PRINCESS / NAP SPECIALIST</p>
+          <h1 id="hero-title">
+            small princess,<br class="desktop-break">
+            big opinions<span class="heading-dot" aria-hidden="true">.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Meet Marlow, a tiny Persian with a royal appetite.
+          </p>
+          <button class="hello-button" id="hello-button" type="button">
+            Say hello <span aria-hidden="true">↗</span>
+          </button>
+          <p class="hello-message" id="hello-message" aria-live="polite"></p>
+        </div>
+
+        <figure class="hero-portrait">
+          <img
+            src="images/marlow-hero.jpeg"
+            alt="Marlow, a fluffy ginger Persian kitten, looking at the camera"
+          >
+          <figcaption class="portrait-caption">HURAYRAH'S LITTLE WORLD</figcaption>
+        </figure>
+
+        <span class="hero-sparkle sparkle-one" aria-hidden="true">✳</span>
+        <span class="hero-sparkle sparkle-two" aria-hidden="true">✦</span>
+      </section>
+    </main>
+  </body>
+</html>
