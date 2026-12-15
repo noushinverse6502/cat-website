@@ -48,3 +48,69 @@ galleryLightbox.addEventListener("click", (event) => {
 galleryLightbox.addEventListener("close", () => {
   lastGalleryButton.focus();
 });
+
+const petButton = document.querySelector("#pet-button");
+const petButtonArea = document.querySelector(".pet-button-area");
+const petCountText = document.querySelector("#pet-count");
+const petMessage = document.querySelector("#pet-message");
+const petCountKey = "marlow-pet-count";
+let petCount = 0;
+
+// Load the saved count when storage is available.
+try {
+  const savedPetCount = Number(localStorage.getItem(petCountKey));
+  if (Number.isSafeInteger(savedPetCount) && savedPetCount >= 0) {
+    petCount = savedPetCount;
+  }
+} catch (error) {
+  console.warn("Marlow's pet count could not be loaded from storage.", error);
+}
+
+function getPetMilestoneMessage() {
+  if (petCount >= 50) {
+    return "You are now an official royal servant.";
+  }
+  if (petCount >= 25) {
+    return "Marlow is melting.";
+  }
+  if (petCount >= 10) {
+    return "A tiny purr is detected.";
+  }
+  if (petCount >= 1) {
+    return "Marlow allows it.";
+  }
+  return "";
+}
+
+function updatePetCounter() {
+  petCountText.textContent = `Pets given: ${petCount}`;
+  petMessage.textContent = getPetMilestoneMessage();
+}
+
+function showPetHeart() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+
+  const heart = document.createElement("span");
+  heart.className = "pet-pop";
+  heart.textContent = "♥";
+  heart.setAttribute("aria-hidden", "true");
+  heart.addEventListener("animationend", () => heart.remove(), { once: true });
+  petButtonArea.append(heart);
+}
+
+updatePetCounter();
+
+petButton.addEventListener("click", () => {
+  petCount += 1;
+  updatePetCounter();
+  showPetHeart();
+
+  // Keep the counter working even if the browser blocks storage.
+  try {
+    localStorage.setItem(petCountKey, String(petCount));
+  } catch (error) {
+    console.warn("Marlow's pet count could not be saved to storage.", error);
+  }
+});

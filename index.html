@@ -255,6 +255,31 @@
           <span>Treats accepted</span>
         </div>
       </section>
+
+      <!-- A small, gentle pet counter for Marlow. -->
+      <section class="play-section" id="play" aria-labelledby="play-title">
+        <div class="play-heading">
+          <h2 id="play-title">Play</h2>
+          <p>Marlow accepts gentle pets only.</p>
+        </div>
+
+        <div class="play-card">
+          <div class="pet-button-area">
+            <button
+              class="hello-button pet-button"
+              id="pet-button"
+              type="button"
+              aria-describedby="pet-count pet-message"
+            >
+              Pet Marlow
+            </button>
+          </div>
+          <p class="pet-count" id="pet-count" aria-live="polite" aria-atomic="true">
+            Pets given: 0
+          </p>
+          <p class="pet-message" id="pet-message"></p>
+        </div>
+      </section>
     </main>
 
     <dialog class="gallery-lightbox" id="gallery-lightbox" aria-labelledby="lightbox-caption">
