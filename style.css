@@ -550,6 +550,59 @@ a {
   line-height: 1;
 }
 
+/* Keep the footer cozy, centered, and easy to read on phones. */
+.site-footer {
+  padding: 38px 20px 24px;
+  border-radius: 32px 32px 0 0;
+  color: var(--cream);
+  background: var(--plum);
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  max-width: 680px;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin: 0 auto;
+}
+
+.footer-paw {
+  width: 28px;
+  height: 28px;
+  color: var(--sage);
+}
+
+.footer-contact {
+  max-width: 560px;
+  margin: 0;
+  font-family: var(--font-italic);
+  font-size: clamp(1.3rem, 5vw, 1.65rem);
+  font-style: italic;
+  line-height: 1.35;
+}
+
+.footer-made,
+.footer-copyright {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  line-height: 1.6;
+}
+
+.footer-back-top {
+  min-height: 38px;
+  padding: 7px 14px;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+.footer-copyright {
+  margin-top: 6px;
+  color: var(--sage);
+}
+
 /* A centered legend card, with the color dots from Marlow's palette. */
 .fun-facts {
   width: min(100% - 40px, 1060px);
