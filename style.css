@@ -215,6 +215,108 @@ a {
   object-position: center 54%;
 }
 
+/* Keep the About cards stacked on phones and roomy on larger screens. */
+.about {
+  width: min(100% - 40px, 1060px);
+  margin: 0 auto;
+  padding: 62px 0 76px;
+  scroll-margin-top: 24px;
+}
+
+.about-heading {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.about-heading h2 {
+  margin: 0;
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 8vw, 2.8rem);
+  letter-spacing: -0.06em;
+}
+
+.about-heading p {
+  margin: 14px 0 0;
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.trait-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.trait-card {
+  min-height: 180px;
+  padding: 22px;
+  border: 3px solid var(--plum);
+  border-radius: 24px;
+  background: #FFFCF5;
+  box-shadow: 6px 6px 0 var(--plum);
+}
+
+.trait-card:nth-child(2) {
+  background: #F7FBF4;
+}
+
+.trait-card:nth-child(3) {
+  background: #F4FAFC;
+}
+
+.trait-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--plum);
+  background: var(--peach);
+  font-size: 1.25rem;
+}
+
+.trait-card:nth-child(2) .trait-icon {
+  background: var(--sage);
+}
+
+.trait-card:nth-child(3) .trait-icon {
+  background: var(--sky);
+}
+
+.trait-card h3 {
+  margin: 15px 0 5px;
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  letter-spacing: -0.04em;
+}
+
+.trait-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.about-tags span {
+  padding: 7px 12px;
+  border: 1px solid rgb(94 42 74 / 18%);
+  border-radius: 999px;
+  color: var(--plum);
+  background: var(--sky);
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+}
+
 .portrait-caption {
   position: absolute;
   right: -9px;
@@ -332,6 +434,22 @@ a {
 
   .hero-portrait {
     flex-basis: 390px;
+  }
+}
+
+@media (min-width: 700px) {
+  .about {
+    padding-top: 78px;
+  }
+
+  .trait-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .trait-card {
+    min-height: 205px;
+    padding: 24px;
   }
 }
 
