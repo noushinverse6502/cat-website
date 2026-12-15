@@ -550,6 +550,124 @@ a {
   line-height: 1;
 }
 
+/* A centered legend card, with the color dots from Marlow's palette. */
+.fun-facts {
+  width: min(100% - 40px, 1060px);
+  margin: 0 auto;
+  padding: 8px 0 84px;
+}
+
+.fun-facts-heading {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.fun-facts-heading h2 {
+  margin: 0;
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 8vw, 2.8rem);
+  letter-spacing: -0.06em;
+}
+
+.fun-facts-heading p {
+  margin: 8px 0 0;
+  color: var(--plum);
+  font-family: var(--font-italic);
+  font-size: clamp(1.2rem, 5vw, 1.55rem);
+  font-style: italic;
+}
+
+.facts-card-wrap {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 700px);
+  margin: 0 auto;
+  padding: 12px 8px;
+}
+
+.facts-card-wrap::before {
+  position: absolute;
+  z-index: -1;
+  top: 4%;
+  left: 2%;
+  width: 96%;
+  height: 92%;
+  border-radius: 46% 54% 50% 50% / 46% 43% 57% 54%;
+  background: linear-gradient(140deg, var(--sage), var(--sky));
+  content: "";
+  transform: rotate(-3deg);
+}
+
+.facts-card {
+  padding: 22px 18px;
+  border: 4px solid var(--plum);
+  border-radius: 24px;
+  background: #FFFCF5;
+  box-shadow: 7px 7px 0 var(--plum);
+}
+
+.facts-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.facts-list li {
+  display: grid;
+  grid-template-columns: 12px minmax(0, 1fr);
+  align-items: start;
+  gap: 11px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.facts-list li::before {
+  width: 11px;
+  height: 11px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: var(--ginger);
+  content: "";
+}
+
+.facts-list li:nth-child(2)::before { background: var(--peach); }
+.facts-list li:nth-child(3)::before { background: var(--sage); }
+.facts-list li:nth-child(4)::before { background: var(--sky); }
+.facts-list li:nth-child(5)::before { background: var(--plum); }
+.facts-list li:nth-child(6)::before { background: var(--amber); }
+.facts-list li:nth-child(7)::before { background: var(--ginger); }
+.facts-list li:nth-child(8)::before { background: var(--sage); }
+
+.facts-list strong {
+  color: var(--plum);
+  font-weight: 700;
+}
+
+.treat-badge {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 9px;
+  margin: 28px auto 0;
+  padding: 9px 16px;
+  border: 2px solid var(--plum);
+  border-radius: 999px;
+  color: var(--plum);
+  background: var(--peach);
+  box-shadow: 4px 4px 0 var(--plum);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.treat-badge svg {
+  width: 20px;
+  height: 20px;
+  color: var(--amber);
+}
+
 .portrait-caption {
   position: absolute;
   right: -9px;
@@ -688,6 +806,10 @@ a {
   .gallery-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 22px;
+  }
+
+  .facts-card {
+    padding: 30px 34px;
   }
 }
 
