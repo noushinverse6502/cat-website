@@ -114,3 +114,25 @@ petButton.addEventListener("click", () => {
     console.warn("Marlow's pet count could not be saved to storage.", error);
   }
 });
+
+const moodButton = document.querySelector("#mood-button");
+const moodDisplay = document.querySelector("#mood-display");
+const moods = [
+  "Feeling royal. Bow, please.",
+  "Plotting a nap.",
+  "Suspiciously hungry.",
+  "Chaos mode: on.",
+  "Too cute to function.",
+  "Do not disturb the princess.",
+  "Chirping at nothing.",
+  "Judging you, lovingly."
+];
+let previousMood = "";
+
+// Pick from the other moods so the same one never repeats back-to-back.
+moodButton.addEventListener("click", () => {
+  const availableMoods = moods.filter((mood) => mood !== previousMood);
+  const moodIndex = Math.floor(Math.random() * availableMoods.length);
+  previousMood = availableMoods[moodIndex];
+  moodDisplay.textContent = previousMood;
+});

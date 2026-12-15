@@ -946,6 +946,55 @@ a {
   font-style: italic;
 }
 
+.mood-feature {
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid rgb(94 42 74 / 16%);
+}
+
+.mood-button {
+  width: min(100%, 320px);
+  min-height: 58px;
+}
+
+.mood-bubble {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 22px auto 8px;
+  padding: 14px 18px;
+  border: 4px solid var(--plum);
+  border-radius: 22px;
+  color: var(--plum);
+  background: var(--sky);
+  box-shadow: 6px 6px 0 var(--plum);
+  font-family: var(--font-italic);
+  font-size: clamp(1.25rem, 5vw, 1.6rem);
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.mood-bubble::before,
+.mood-bubble::after {
+  position: absolute;
+  left: calc(50% - 12px);
+  width: 0;
+  height: 0;
+  border-right: 12px solid transparent;
+  border-left: 12px solid transparent;
+  content: "";
+}
+
+.mood-bubble::before {
+  top: -17px;
+  border-bottom: 14px solid var(--plum);
+}
+
+.mood-bubble::after {
+  top: -10px;
+  border-bottom: 11px solid var(--sky);
+}
+
 .pet-pop {
   position: absolute;
   top: 0;
