@@ -186,9 +186,9 @@ a {
 .hero-portrait {
   position: relative;
   isolation: isolate;
-  width: min(82vw, 350px);
+  width: min(90vw, 390px);
   margin: 0;
-  padding: 0 0 12px;
+  padding: 0 12px;
 }
 
 .hero-portrait::before {
@@ -207,24 +207,7 @@ a {
 .hero-portrait img {
   display: block;
   width: 100%;
-  aspect-ratio: 0.82;
-  border: 8px solid #FFFCF5;
-  border-radius: 48% 48% 24px 24px;
-  box-shadow: 0 18px 40px rgb(94 42 74 / 12%);
-  object-fit: cover;
-  object-position: center 54%;
-}
-
-.portrait-caption {
-  position: absolute;
-  right: -9px;
-  bottom: 0;
-  padding: 10px 13px;
-  border: 1px solid rgb(94 42 74 / 12%);
-  border-radius: 999px;
-  background: var(--cream);
-  font-size: 0.52rem;
-  letter-spacing: 0.08em;
+  height: auto;
 }
 
 .hero-sparkle {
@@ -299,15 +282,6 @@ a {
   .hero-portrait {
     flex: 0 1 39%;
     width: min(39vw, 390px);
-  }
-
-  .hero-portrait img {
-    aspect-ratio: 0.78;
-    border-width: 10px;
-  }
-
-  .portrait-caption {
-    right: 0;
   }
 
   .sparkle-one {
