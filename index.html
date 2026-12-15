@@ -156,6 +156,86 @@
           </svg>
         </div>
       </section>
+
+      <!-- Click a photo to see it larger. -->
+      <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <h2 id="gallery-title">Gallery</h2>
+          <p>Click a photo to see Marlow up close.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <button class="gallery-photo" type="button" aria-label="View Royal pose photo">
+              <img
+                src="images/marlow-simba-pose.jpeg"
+                alt="Marlow lying on her back and gazing up at the camera from under a patterned table."
+                loading="lazy"
+              >
+            </button>
+            <figcaption>Royal pose</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="gallery-photo" type="button" aria-label="View Snack inspection photo">
+              <img
+                src="images/marlow-eating.jpeg"
+                alt="Marlow sits on a patterned rug and eats from a spoon held by her person."
+                loading="lazy"
+              >
+            </button>
+            <figcaption>Snack inspection</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="gallery-photo" type="button" aria-label="View Family time photo">
+              <img
+                src="images/marlow-mom.jpeg"
+                alt="A child cuddles Marlow, whose ginger fur peeks out from a soft blanket."
+                loading="lazy"
+              >
+            </button>
+            <figcaption>Family time</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="gallery-photo" type="button" aria-label="View Official nap photo">
+              <img
+                src="images/marlow-nap.jpeg"
+                alt="Marlow sleeps with her eyes closed, tucked into a red and white patterned blanket."
+                loading="lazy"
+              >
+            </button>
+            <figcaption>Official nap</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="gallery-photo" type="button" aria-label="View Portrait of a princess photo">
+              <img
+                src="images/marlow-hero.jpeg"
+                alt="Fluffy ginger Persian Marlow sits upright and looks straight at the camera."
+                loading="lazy"
+              >
+            </button>
+            <figcaption>Portrait of a princess</figcaption>
+          </figure>
+        </div>
+      </section>
     </main>
+
+    <dialog class="gallery-lightbox" id="gallery-lightbox" aria-labelledby="lightbox-caption">
+      <button
+        class="lightbox-close"
+        id="lightbox-close"
+        type="button"
+        aria-label="Close photo"
+      >
+        &times;
+      </button>
+      <figure>
+        <img id="lightbox-image" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </dialog>
   </body>
 </html>

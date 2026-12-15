@@ -414,6 +414,142 @@ a {
   transform: rotate(-12deg);
 }
 
+.gallery {
+  width: min(100% - 40px, 1060px);
+  margin: 0 auto;
+  padding: 12px 0 80px;
+  scroll-margin-top: 24px;
+}
+
+.gallery-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.gallery-heading h2 {
+  margin: 0;
+  color: var(--plum);
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 8vw, 2.8rem);
+  letter-spacing: -0.06em;
+}
+
+.gallery-heading p {
+  margin: 8px 0 0;
+  color: var(--plum);
+  font-family: var(--font-italic);
+  font-size: clamp(1.2rem, 5vw, 1.55rem);
+  font-style: italic;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 16px;
+}
+
+.gallery-card {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--plum);
+  border-radius: 18px;
+  background: var(--sky);
+  box-shadow: 4px 4px 0 rgb(94 42 74 / 20%);
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.gallery-photo:hover {
+  transform: translateY(-3px);
+  box-shadow: 4px 7px 0 rgb(94 42 74 / 20%);
+}
+
+.gallery-photo:focus-visible,
+.lightbox-close:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 4px;
+}
+
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.gallery-card figcaption {
+  margin-top: 10px;
+  color: var(--plum);
+  font-size: 0.83rem;
+  font-weight: 700;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  width: min(92vw, 960px);
+  max-width: 92vw;
+  max-height: 92vh;
+  padding: 46px 16px 18px;
+  overflow: auto;
+  border: 2px solid var(--cream);
+  border-radius: 22px;
+  color: var(--charcoal);
+  background: var(--cream);
+}
+
+.gallery-lightbox::backdrop {
+  background: rgb(46 42 43 / 88%);
+}
+
+.gallery-lightbox figure {
+  margin: 0;
+}
+
+.gallery-lightbox img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.gallery-lightbox figcaption {
+  margin-top: 12px;
+  color: var(--plum);
+  font-family: var(--font-italic);
+  font-size: 1.35rem;
+  font-style: italic;
+  text-align: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 9px;
+  right: 10px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid var(--plum);
+  border-radius: 50%;
+  color: var(--plum);
+  background: var(--peach);
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
 .portrait-caption {
   position: absolute;
   right: -9px;
@@ -547,6 +683,11 @@ a {
   .trait-card {
     min-height: 205px;
     padding: 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 22px;
   }
 }
 
